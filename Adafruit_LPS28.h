@@ -38,7 +38,7 @@
 #define LPS28_FIFO_CTRL 0x14     ///< FIFO Control Register
 #define LPS28_FIFO_WTM 0x15      ///< FIFO Watermark Register
 #define LPS28_REF_P 0x16         ///< Reference Pressure Register (2 bytes)
-#define LPS28_RPDS 0x18          ///< RPDS Register (Pressure Offset, 2 bytes)
+#define LPS28_RPDS 0x1A          ///< RPDS Register (Pressure Offset, 2 bytes)
 #define LPS28_INT_SOURCE 0x24    ///< INT_SOURCE Register
 #define LPS28_FIFO_STATUS1 0x25  ///< FIFO_STATUS1 Register
 #define LPS28_FIFO_STATUS2 0x26  ///< FIFO_STATUS2 Register
